@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Celloveszet.Tests/Celloveszet.Tests.csproj" />
+  <Project Path="../celloveszetWPF/celloveszetWPF.csproj" />
+  <Project Path="celloveszetCLI.csproj" />
+</Solution>
